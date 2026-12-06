@@ -40,7 +40,7 @@
                 "app_path": "/proc",
                 "eventq_index": 0,
                 "host_paths": [
-                    "lbm_s_WIB/fs/proc"
+                    "lbm_s_WIB_256/fs/proc"
                 ]
             },
             {
@@ -51,7 +51,7 @@
                 "app_path": "/sys",
                 "eventq_index": 0,
                 "host_paths": [
-                    "lbm_s_WIB/fs/sys"
+                    "lbm_s_WIB_256/fs/sys"
                 ]
             },
             {
@@ -62,7 +62,7 @@
                 "app_path": "/tmp",
                 "eventq_index": 0,
                 "host_paths": [
-                    "lbm_s_WIB/fs/tmp"
+                    "lbm_s_WIB_256/fs/tmp"
                 ]
             },
             {
@@ -1613,7 +1613,7 @@
                 "numPhysIntRegs": 128,
                 "numPhysVecPredRegs": 32,
                 "numPhysVecRegs": 256,
-                "numROBEntries": 128,
+                "numROBEntries": 256,
                 "numRobs": 1,
                 "numThreads": 1,
                 "power_gating_on_idle": false,
@@ -1667,7 +1667,7 @@
                 },
                 "trapLatency": 13,
                 "wbWidth": 8,
-                "wibSize": 128,
+                "wibSize": 256,
                 "workload": [
                     "system.cpu.workload"
                 ]
