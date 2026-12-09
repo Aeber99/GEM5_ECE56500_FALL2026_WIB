@@ -76,6 +76,9 @@ class BaseCache(ClockedObject):
     cxx_header = "mem/cache/base.hh"
     cxx_class = 'gem5::BaseCache'
 
+    # victim cache flag
+    is_victim_cache = Param.Bool(False, "Enable Jouppi victim cache behavior")
+
     size = Param.MemorySize("Capacity")
     assoc = Param.Unsigned("Associativity")
 
