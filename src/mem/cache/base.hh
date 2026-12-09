@@ -103,6 +103,7 @@ class BaseCache : public ClockedObject
         MSHRQueue_MSHRs,
         MSHRQueue_WriteBuffer
     };
+    const bool is_victim_cache;
 
   public:
     /**
