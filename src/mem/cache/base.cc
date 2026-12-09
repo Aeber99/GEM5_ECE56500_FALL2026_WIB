@@ -1474,7 +1474,9 @@ BaseCache::access(PacketPtr pkt, CacheBlk *&blk, Cycles &lat,
 
         satisfyRequest(pkt, blk);
         maintainClusivity(pkt->fromCache(), blk);
-
+        if (is_victim_cache && pkt->fromCache() && blk ->isValid){
+            evictBlock(blk, writebacks);
+        }
         return true;
     }
 
@@ -1498,7 +1500,7 @@ void
 BaseCache::maintainClusivity(bool from_cache, CacheBlk *blk)
 {
     if (from_cache && blk && blk->isValid() &&
-        !blk->isSet(CacheBlk::DirtyBit) && clusivity == enums::mostly_excl) {
+        !blk->isSet(CacheBlk::DirtyBit) && clusivity == enums::mostly_excl || is_victim_cache ) {
         // if we have responded to a cache, and our block is still
         // valid, but not dirty, and this cache is mostly exclusive
         // with respect to the cache above, drop the block
