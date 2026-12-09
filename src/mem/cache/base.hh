@@ -441,12 +441,16 @@ class BaseCache : public ClockedObject
      */
     inline bool allocOnFill(MemCmd cmd) const
     {
+        if (is_victim_cache){
+            return true;
+        }
+        else {
         return clusivity == enums::mostly_incl ||
             cmd == MemCmd::WriteLineReq ||
             cmd == MemCmd::ReadReq ||
             cmd == MemCmd::WriteReq ||
             cmd.isPrefetch() ||
-            cmd.isLLSC();
+            cmd.isLLSC();}
     }
 
     /**
