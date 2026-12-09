@@ -1500,7 +1500,7 @@ void
 BaseCache::maintainClusivity(bool from_cache, CacheBlk *blk)
 {
     if (from_cache && blk && blk->isValid() &&
-        !blk->isSet(CacheBlk::DirtyBit) && clusivity == enums::mostly_excl || is_victim_cache ) {
+        !blk->isSet(CacheBlk::DirtyBit) && (clusivity == enums::mostly_excl || is_victim_cache) ) {
         // if we have responded to a cache, and our block is still
         // valid, but not dirty, and this cache is mostly exclusive
         // with respect to the cache above, drop the block
