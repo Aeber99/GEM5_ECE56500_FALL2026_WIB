@@ -103,7 +103,6 @@ class BaseCache : public ClockedObject
         MSHRQueue_MSHRs,
         MSHRQueue_WriteBuffer
     };
-    const bool is_victim_cache;
 
   public:
     /**
@@ -938,6 +937,8 @@ class BaseCache : public ClockedObject
      * that we currently do not support strict clusivity policies.
      */
     const enums::Clusivity clusivity;
+
+    const bool is_victim_cache;
 
     /**
      * Is this cache read only, for example the instruction cache, or

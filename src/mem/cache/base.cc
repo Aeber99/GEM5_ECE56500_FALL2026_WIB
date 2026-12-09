@@ -81,7 +81,6 @@ BaseCache::BaseCache(const BaseCacheParams &p, unsigned blk_size)
     cpuSidePort (p.name + ".cpu_side_port", this, "CpuSidePort"),
     memSidePort(p.name + ".mem_side_port", this, "MemSidePort"),
     mshrQueue("MSHRs", p.mshrs, 0, p.demand_mshr_reserve, p.name),
-    is_victim_cache(p.is_victim_cache),
       writeBuffer("write buffer", p.write_buffers, p.mshrs, p.name),
       tags(p.tags),
       compressor(p.compressor),
@@ -102,6 +101,7 @@ BaseCache::BaseCache(const BaseCacheParams &p, unsigned blk_size)
       numTarget(p.tgts_per_mshr),
       forwardSnoops(true),
       clusivity(p.clusivity),
+      is_victim_cache(p.is_victim_cache),
       isReadOnly(p.is_read_only),
       replaceExpansions(p.replace_expansions),
       moveContractions(p.move_contractions),
@@ -1474,7 +1474,7 @@ BaseCache::access(PacketPtr pkt, CacheBlk *&blk, Cycles &lat,
 
         satisfyRequest(pkt, blk);
         maintainClusivity(pkt->fromCache(), blk);
-        if (is_victim_cache && pkt->fromCache() && blk ->isValid){
+        if (is_victim_cache && pkt->fromCache() && blk ->isValid()){
             evictBlock(blk, writebacks);
         }
         return true;
