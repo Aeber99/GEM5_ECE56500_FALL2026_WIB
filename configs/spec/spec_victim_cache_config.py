@@ -175,7 +175,12 @@ parser.add_argument("--enable-fast-forward", action='store_true',
                     help="Enable fast-forward: 1B fast-forward + 100M simulation")
 parser.add_argument("--measure-ff-time", action='store_true',
                     help="Measure and report fast-forward execution time")
-
+# parameters for victim cache size
+parser.add_argument("--victim-entries", type=int, default=64, choices=[16, 64],
+                    help="Number of victim cache entries (16=1kB, 64=4kB)")
+parser.add_argument("--victim-policy", type=str, default="custom",
+                    choices=["custom", "mostly_excl"],
+                    help="Victim cache implementation to use")
 args = parser.parse_args()
 
 
@@ -302,8 +307,17 @@ else:
         
         # L2 Cache (Victim Cache): 64 entries, fully-assoc, 1 cycle, mostly_excl
         # This simulates a victim cache between L1 and L3
-        system.l2 = VictimCacheL2(clk_domain=system.cpu_clk_domain)
-        print("L2 (Victim):  4KB (64 entries), fully-assoc, 1 cycle, mostly_excl")
+        # system.l2 = VictimCacheL2(clk_domain=system.cpu_clk_domain)
+
+        vc_size = f"{args.victim_entries * 64 // 1024}kB"
+        system.l2 = VictimCacheL2(
+            clk_domain=system.cpu_clk_domain,
+            size=vc_size,
+            assoc=args.victim_entries,
+            clusivity='mostly_excl' if args.victim_policy == 'mostly_excl' else 'mostly_incl',
+            is_victim_cache=(args.victim_policy == 'custom'),
+        )
+        print("L2 (Victim):  ?KB (some entries), fully-assoc, 1 cycle, mostly_excl")
         
         # Create crossbars for three-level hierarchy
         # L1 ← tol2bus → L2 ← tol3bus → L3 ← membus → Memory

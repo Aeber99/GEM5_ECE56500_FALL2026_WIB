@@ -81,7 +81,7 @@ BaseCache::BaseCache(const BaseCacheParams &p, unsigned blk_size)
     cpuSidePort (p.name + ".cpu_side_port", this, "CpuSidePort"),
     memSidePort(p.name + ".mem_side_port", this, "MemSidePort"),
     mshrQueue("MSHRs", p.mshrs, 0, p.demand_mshr_reserve, p.name),
-    // is_victim_cache(p.is_victim_cache),
+    is_victim_cache(p.is_victim_cache),
       writeBuffer("write buffer", p.write_buffers, p.mshrs, p.name),
       tags(p.tags),
       compressor(p.compressor),
