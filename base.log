@@ -1,0 +1,7 @@
+nohup: ignoring input
+start lbm_s_base
+start mcf_s_base
+start bwaves_s_base
+start exchange2_s_base
+start nab_s_base
+all base runs done

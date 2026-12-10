@@ -1,0 +1,27 @@
+nohup: ignoring input
+start lbm_s_vc64
+start lbm_s_vc16
+start lbm_s_mx64
+start lbm_s_mx16
+start lbm_s_base
+start mcf_s_vc64
+start mcf_s_vc16
+start mcf_s_mx64
+start mcf_s_mx16
+start mcf_s_base
+skip bwaves_s_vc64 (stats.txt already exists)
+start bwaves_s_vc16
+start bwaves_s_mx64
+start bwaves_s_mx16
+start bwaves_s_base
+start exchange2_s_vc64
+start exchange2_s_vc16
+start exchange2_s_mx64
+start exchange2_s_mx16
+start exchange2_s_base
+start nab_s_vc64
+start nab_s_vc16
+start nab_s_mx64
+start nab_s_mx16
+start nab_s_base
+all done

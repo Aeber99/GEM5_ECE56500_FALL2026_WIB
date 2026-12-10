@@ -1,0 +1,52 @@
+Global frequency set at 1000000000000 ticks per second
+build/ECE565-X86/base/statistics.hh:280: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+build/ECE565-X86/base/statistics.hh:280: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+build/ECE565-X86/base/remote_gdb.cc:381: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 22.0.0.2
+gem5 compiled Dec  9 2026 01:08:10
+gem5 started Dec  9 2026 15:58:15
+gem5 executing on qstruct.ecn.purdue.edu, pid 2351529
+command line: ./build/ECE565-X86/gem5.opt -d bwaves_s_mx16 configs/spec/spec_victim_cache_config.py --cpu-type=X86MinorCPU --caches --l2cache --enable-fast-forward -b bwaves_s --enable-victim-cache --victim-policy=mostly_excl --victim-entries=16
+
+info: Standard input is not a terminal, disabling listeners.
+Fast-forward mode: 1,000,000,000 FF, 100,000,000 detailed
+Will fast-forward 1,000,000,000 then simulate 100,000,000 instructions
+L3 (Real L2): 128KB, 4-way, 20 cycles, mostly_incl
+L2 (Victim):  ?KB (some entries), fully-assoc, 1 cycle, mostly_excl
+--------------------------------------------------------------------------------
+Memory Configuration:
+  Memory latency: 300 CPU cycles (150ns @ 2GHz)
+  Frontend: 75ns, Backend: 75ns
+================================================================================
+
+Executing with fast-forward: 1,000,000,000 instructions
+Detailed simulation: 100,000,000 instructions
+
+Switch at instruction count:1000000000
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+build/ECE565-X86/sim/simulate.cc:194: info: Entering event queue @ 0.  Starting simulation...
+build/ECE565-X86/sim/mem_state.cc:443: info: Increasing stack size by one page.
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:74: warn: ignoring syscall mprotect(...)
+build/ECE565-X86/sim/syscall_emul.cc:86: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+build/ECE565-X86/sim/mem_state.cc:443: info: Increasing stack size by one page.
+build/ECE565-X86/sim/simulate.cc:194: info: Entering event queue @ 1216262798000.  Starting simulation...
+build/ECE565-X86/sim/power_state.cc:106: warn: PowerState: Already in the requested power state, request ignored
+Switched CPUS @ tick 1216262798000
+switching cpus
+**** REAL SIMULATION ****
+build/ECE565-X86/sim/simulate.cc:194: info: Entering event queue @ 1216262799000.  Starting simulation...
+Exiting @ tick 1435922846000 because a thread reached the max instruction count
