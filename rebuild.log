@@ -1,0 +1,54 @@
+nohup: ignoring input
+===== vc16: building gem5 =====
+build done for vc16
+start lbm_s_vc16_v3
+done  lbm_s_vc16_v3
+start mcf_s_vc16_v3
+done  mcf_s_vc16_v3
+start bwaves_s_vc16_v3
+done  bwaves_s_vc16_v3
+start exchange2_s_vc16_v3
+done  exchange2_s_vc16_v3
+start nab_s_vc16_v3
+done  nab_s_vc16_v3
+===== vc16 done =====
+===== vc64: building gem5 =====
+build done for vc64
+start lbm_s_vc64_v3
+done  lbm_s_vc64_v3
+start mcf_s_vc64_v3
+done  mcf_s_vc64_v3
+start bwaves_s_vc64_v3
+done  bwaves_s_vc64_v3
+start exchange2_s_vc64_v3
+done  exchange2_s_vc64_v3
+start nab_s_vc64_v3
+done  nab_s_vc64_v3
+===== vc64 done =====
+===== mx16: building gem5 =====
+build done for mx16
+start lbm_s_mx16_v3
+done  lbm_s_mx16_v3
+start mcf_s_mx16_v3
+done  mcf_s_mx16_v3
+start bwaves_s_mx16_v3
+done  bwaves_s_mx16_v3
+start exchange2_s_mx16_v3
+done  exchange2_s_mx16_v3
+start nab_s_mx16_v3
+done  nab_s_mx16_v3
+===== mx16 done =====
+===== mx64: building gem5 =====
+build done for mx64
+start lbm_s_mx64_v3
+done  lbm_s_mx64_v3
+start mcf_s_mx64_v3
+done  mcf_s_mx64_v3
+start bwaves_s_mx64_v3
+done  bwaves_s_mx64_v3
+start exchange2_s_mx64_v3
+done  exchange2_s_mx64_v3
+start nab_s_mx64_v3
+done  nab_s_mx64_v3
+===== mx64 done =====
+all done (tag: v3)

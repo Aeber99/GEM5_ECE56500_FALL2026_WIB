@@ -1,0 +1,58 @@
+scons: Reading SConscript files ...
+Mkdir("/home/shay/a/aharlano/GEM5_ECE56500_FALL2026_WIB/build/ECE565-X86/gem5.build")
+Checking for linker -Wl,--as-needed support... (cached) yes
+Checking for compiler -Wno-free-nonheap-object support... (cached) yes
+Checking for compiler -gz support... (cached) no
+Warning: Can't enable object file debug section compression
+Checking for linker -gz support... (cached) no
+Warning: Can't enable executable debug section compression
+Info: Using Python config: python3-config
+Checking for C header file Python.h... (cached) yes
+Checking Python version... (cached) 3.6.8
+Checking for accept(0,0,0) in C++ library None... (cached) yes
+Checking for zlibVersion() in C++ library z... (cached) yes
+Checking for C library tcmalloc... (cached) yes
+Building in /home/shay/a/aharlano/GEM5_ECE56500_FALL2026_WIB/build/ECE565-X86
+Using saved variables file(s) /home/shay/a/aharlano/GEM5_ECE56500_FALL2026_WIB/build/ECE565-X86/gem5.build/variables
+Checking for C header file fenv.h... (cached) yes
+Checking for C header file png.h... (cached) yes
+Checking for clock_nanosleep(0,0,NULL,NULL) in C library None... (cached) yes
+Checking for C header file valgrind/valgrind.h... (cached) yes
+Warning: Deprecated namespaces are not supported by this compiler.
+         Please make sure to check the mailing list for deprecation
+         announcements.
+Checking for pkg-config package hdf5-serial... (cached) no
+Checking for pkg-config package hdf5... (cached) no
+Warning: Couldn't find HDF5 C++ libraries. Disabling HDF5 support.
+Checking for C header file linux/kvm.h... (cached) yes
+Checking for timer_create(CLOCK_MONOTONIC, NULL, NULL) in C library None... (cached) no
+Checking for timer_create(CLOCK_MONOTONIC, NULL, NULL) in C library rt... (cached) yes
+Checking size of struct kvm_xsave ... (cached) yes
+Checking for member exclude_host in struct perf_event_attr...(cached) yes
+Checking for C header file linux/if_tun.h... (cached) yes
+Checking for shm_open("/test", 0, 0) in C library None... (cached) yes
+Warning: While checking protoc version: [Errno 2] No such file or directory:
+         'protoc': 'protoc'
+Warning: Protocol buffer compiler (protoc) not found.
+         Please install protobuf-compiler for tracing support.
+Checking for char temp; backtrace_symbols_fd((void *)&temp, 0, 0) in C library None... (cached) yes
+Checking whether __i386__ is declared... (cached) no
+Checking whether __x86_64__ is declared... (cached) yes
+Checking for compiler -Wno-self-assign-overloaded support... (cached) yes
+Checking for compiler -Wno-free-nonheap-object support... (cached) yes
+scons: done reading SConscript files.
+scons: Building targets ...
+ [VER TAGS]  -> ECE565-X86/sim/tags.cc
+scons: `build/ECE565-X86/gem5.opt' is up to date.
+scons: done building targets.
+*** Summary of Warnings ***
+Warning: Can't enable object file debug section compression
+Warning: Can't enable executable debug section compression
+Warning: Deprecated namespaces are not supported by this compiler.
+         Please make sure to check the mailing list for deprecation
+         announcements.
+Warning: Couldn't find HDF5 C++ libraries. Disabling HDF5 support.
+Warning: While checking protoc version: [Errno 2] No such file or directory:
+         'protoc': 'protoc'
+Warning: Protocol buffer compiler (protoc) not found.
+         Please install protobuf-compiler for tracing support.

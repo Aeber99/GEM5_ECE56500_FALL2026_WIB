@@ -71,8 +71,9 @@ class VictimCacheL2(Cache):
     
     clusivity = 'mostly_excl'
 
+
     tags = FALRU()
-    
+   # replacement_policy = FIFORP
     # Disable prefetching
     prefetcher = NULL
 
