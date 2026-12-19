@@ -441,7 +441,7 @@ class BaseCache : public ClockedObject
     inline bool allocOnFill(MemCmd cmd) const
     {
         if (is_victim_cache){
-            return true;
+            return false;
         }
         else {
         return clusivity == enums::mostly_incl ||
