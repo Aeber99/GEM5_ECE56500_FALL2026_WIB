@@ -315,7 +315,7 @@ else:
             clk_domain=system.cpu_clk_domain,
             size=vc_size,
             assoc=args.victim_entries,
-            clusivity='mostly_excl' if args.victim_policy == 'mostly_excl' else 'mostly_incl',
+            clusivity='mostly_excl' if args.victim_policy == ('mostly_excl' or 'custom') else 'mostly_incl',
             is_victim_cache=(args.victim_policy == 'custom'),
         )
         print("L2 (Victim):  ?KB (some entries), fully-assoc, 1 cycle, mostly_excl")
