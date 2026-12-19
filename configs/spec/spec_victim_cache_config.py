@@ -359,7 +359,7 @@ else:
         if args.victim_cache_enabled:
             # Victim cache config: Send L1 evictions to victim cache
             dcache.writeback_clean = True
-            icache.writeback_clean = False 
+            icache.writeback_clean = True
         else:
             # Baseline config: Normal L1 behavior (no writeback of clean lines)
             dcache.writeback_clean = False

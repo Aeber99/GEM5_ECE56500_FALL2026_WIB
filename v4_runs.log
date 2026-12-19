@@ -1,0 +1,12 @@
+nohup: ignoring input
+Starting lbm_s_v4_vc16
+Starting mcf_s_v4_vc16
+Starting bwaves_s_v4_vc16
+Starting exchange2_s_v4_vc16
+Starting nab_s_v4_vc16
+Starting lbm_s_v4_vc64
+Starting mcf_s_v4_vc64
+Starting bwaves_s_v4_vc64
+Starting exchange2_s_v4_vc64
+Starting nab_s_v4_vc64
+All v4 runs done.
